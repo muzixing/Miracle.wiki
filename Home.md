@@ -1,7 +1,21 @@
 # Miracle
 
-Welcome to the Miracle wiki!
+* Miracle is a mini controller.
+* Miracle uses the Tornado to build the network communication component.
+* Miracle defines the data structures of OpenFlow by Scapy.
+* Author: Cheng Li, Weichen Zhao
 
-Miracle is a micro-controller created by Cheng LI and RichardZhao.
+##Install
 
+###Tornado
+
+	pip install tornado
+
+###Scapy
+
+	apt-get install scapy
+
+##Getting Started
+	cd Miracle
+	python miracle.py
 
